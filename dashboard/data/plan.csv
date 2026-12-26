@@ -1,0 +1,15 @@
+line,platform,format,goal,kpi,spend,budget_done,result_done,versus_plan,versus_text,budget_text,cost_fact,cost_plan,verdict
+Demand Gen · Fashion shoppers,Demand Gen,Video,Orders,Reported orders,19077.72,1.0201989,1.2795775,0.28,+28%,102%,$10.50,$13.17,Above plan
+TikTok · Broad 18-34,TikTok,Video,Traffic,Clicks,18414.04,0.93000202,1.187282,0.19,+19%,93%,$0.38,$0.48,Above plan
+Display · Category interest,Display,Banner,Traffic,Clicks,26228.14,0.96426985,1.1476043,0.15,+15%,96%,$0.51,$0.60,Above plan
+YouTube · Broad 18-54,YouTube,TV screens,Awareness,Completed views,15806.08,1.0132103,1.1073562,0.11,+11%,101%,$3.84/1K,$4.20/1K,Above plan
+Display · Competitor visitors,Display,Banner,Traffic,Clicks,21925.72,1.005767,1.0838182,0.08,+8%,101%,$0.66,$0.71,Above plan
+Demand Gen · Lookalike buyers,Demand Gen,Image,Orders,Reported orders,16512.88,0.95450173,1.0284404,0.03,+3%,95%,$7.37,$7.94,On plan
+YouTube · In-market clothing,YouTube,In-stream,Awareness,Completed views,22298.76,1.0228789,1.0179719,0.02,+2%,102%,$12.65/1K,$12.59/1K,On plan
+YouTube · Fashion shoppers,YouTube,In-stream,Awareness,Completed views,26318.01,0.99313245,0.99874641,0,0%,99%,$10.96/1K,$11.02/1K,On plan
+Meta · Site visitors,Meta,Image,Orders,Reported orders,16408.79,1.0191795,0.98205128,-0.02,-2%,102%,$6.12,$5.90,On plan
+Meta · Lookalike buyers,Meta,Carousel,Orders,Reported orders,21704.55,0.91968432,0.96308244,-0.04,-4%,92%,$8.08,$8.46,On plan
+Display · Site visitors,Display,Banner,Orders,Reported orders,18834.79,0.99130474,0.93289037,-0.07,-7%,99%,$6.71,$6.31,Below plan
+YouTube · Broad 18-34,YouTube,Shorts,Awareness,Completed views,12898.43,0.92131643,0.92376527,-0.08,-8%,92%,$11.68/1K,$11.71/1K,Below plan
+Meta · Broad 18-54,Meta,Video,Traffic,Clicks,21188.9,0.95017489,0.91774442,-0.08,-8%,95%,$0.44,$0.43,Below plan
+TikTok · Fashion interest,TikTok,Video,Orders,Reported orders,15065.96,0.92999753,0.875,-0.13,-13%,93%,$7.83,$7.36,Below plan

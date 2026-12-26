@@ -1,0 +1,15 @@
+line_id,placement,tested,variants,metric,difference,difference_low,difference_high,difference_width,difference_text,range_text,winner,has_winner
+YT-1,YouTube · In-stream,Logo,A: At the start   B: At the end,Completion rate,0.19885559,0.18220041,0.21551077,0.033310363,+20%,+18% to +22%,At the end,Yes
+MT-1,Meta · Video,Length,A: 6 s   B: 15 s,CTR,-0.19530728,-0.24723272,-0.14338184,0.10385088,-20%,-25% to -14%,6 s,Yes
+MT-2,Meta · Carousel,First card,A: Price   B: Style,CTR,0.17028768,0.1222529,0.21832246,0.096069558,+17%,+12% to +22%,Style,Yes
+YT-4,YouTube · Shorts,Subtitles,A: Without   B: With,Completion rate,0.1581544,0.14489081,0.171418,0.026527189,+16%,+14% to +17%,With,Yes
+YT-3,YouTube · TV screens,Message,A: Price   B: Style,Completion rate,0.12903733,0.11668095,0.14139371,0.024712761,+13%,+12% to +14%,Style,Yes
+DS-3,Display · Banner,Banner,A: Static   B: Animated,CTR,-0.11856594,-0.16639972,-0.070732159,0.095667558,-12%,-17% to -7%,Static,Yes
+TT-1,TikTok · Video,Author,A: Creator   B: Brand,CTR,-0.045923487,-0.093397653,0.0015506793,0.094948332,-5%,-9% to 0%,No clear winner,No
+DG-1,Demand Gen · Video,Message,A: Price   B: Style,CTR,-0.042585076,-0.093640864,0.0084707131,0.10211158,-4%,-9% to +1%,No clear winner,No
+DS-2,Display · Banner,Message,A: Price   B: Style,CTR,0.03395694,-0.018345621,0.086259501,0.10460512,+3%,-2% to +9%,No clear winner,No
+TT-2,TikTok · Video,Opening,A: Product   B: Person,CTR,-0.020126673,-0.071978594,0.031725248,0.10370384,-2%,-7% to +3%,No clear winner,No
+DG-2,Demand Gen · Image,Picture,A: Studio   B: Street,CTR,0.0180744,-0.033744557,0.069893356,0.10363791,+2%,-3% to +7%,No clear winner,No
+DS-1,Display · Banner,Button,A: Shop now   B: See more,CTR,-0.0095983284,-0.051429116,0.03223246,0.083661576,-1%,-5% to +3%,No clear winner,No
+YT-2,YouTube · In-stream,Opening,A: Product   B: Person,Completion rate,0.0028427547,-0.010700478,0.016385987,0.027086465,0%,-1% to +2%,No clear winner,No
+MT-3,Meta · Image,Picture,A: Studio   B: Street,CTR,0.00056155458,-0.051711052,0.052834161,0.10454521,0%,-5% to +5%,No clear winner,No

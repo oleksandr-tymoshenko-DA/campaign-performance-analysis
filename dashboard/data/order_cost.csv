@@ -1,0 +1,16 @@
+platform,view_no,observer,orders,cost_per_order,label
+Demand Gen,1,Platform report,4059,8.7683173, 
+Demand Gen,2,Web analytics,1351,26.343893,$26
+Demand Gen,3,Lift test,2257,15.766152,$16
+Display,1,Platform report,5571,12.024529, 
+Display,2,Web analytics,1068,62.723455,$63
+Display,3,Lift test,1794,37.334483,$37
+Meta,1,Platform report,7139,8.3067993, 
+Meta,2,Web analytics,2913,20.357789,$20
+Meta,3,Lift test,4966,11.94061,$12
+TikTok,1,Platform report,3645,9.1851852, 
+TikTok,2,Web analytics,1065,31.43662,$31
+TikTok,3,Lift test,2864,11.689708,$12
+YouTube,1,Platform report,4551,16.989954, 
+YouTube,2,Web analytics,1008,76.707619,$77
+YouTube,3,Lift test,4372,17.68387,$18

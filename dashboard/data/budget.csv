@@ -1,0 +1,11 @@
+platform,plan_no,plan,budget,action,budget_change,orders_change,next_order_cost,order_cost_after
+Demand Gen,1,This campaign,35590.6,Keep,1409.4,29.61935,32.737686,34.507035
+Demand Gen,2,Next campaign,37000,Keep,1409.4,29.61935,32.737686,34.507035
+Display,1,This campaign,66988.65,Decrease,-26988.65,-457.91223,74.951234,34.507035
+Display,2,Next campaign,40000,Decrease,-26988.65,-457.91223,74.951234,34.507035
+Meta,1,This campaign,59302.24,Increase,24697.76,883.43862,22.996569,34.507035
+Meta,2,Next campaign,84000,Increase,24697.76,883.43862,22.996569,34.507035
+TikTok,1,This campaign,33480,Keep,520,30.180939,31.793372,34.507035
+TikTok,2,Next campaign,34000,Keep,520,30.180939,31.793372,34.507035
+YouTube,1,This campaign,77321.28,Keep,678.72,29.134293,33.87686,34.507035
+YouTube,2,Next campaign,78000,Keep,678.72,29.134293,33.87686,34.507035

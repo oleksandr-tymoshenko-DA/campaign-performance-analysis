@@ -1,0 +1,13 @@
+region,spend_text,cost_text,spend_index,return_index,extra_orders,cost_per_extra_order,ad_spend,action
+Greyrock,65% of average,$9,64.735094,173.87304,803.74535,9.3839174,7542.28,Add budget
+Eastfield,78% of average,$11,77.714234,143.95615,1563.7496,11.334078,17723.66,Add budget
+Westhaven,90% of average,$12,89.779417,138.41559,2076.8401,11.787764,24481.3,Add budget
+Stonebridge,76% of average,$12,75.574614,131.43923,905.5257,12.413419,11240.67,Add budget
+Riverton,87% of average,$13,86.781338,128.58538,1458.025,12.688925,18500.77,Add budget
+Fairmont,67% of average,$14,66.721523,117.49071,619.329,13.887142,8600.71,Add budget
+Northport,123% of average,$16,122.74204,104.88326,2444.883,15.556441,38033.68,Keep
+Southmoor,73% of average,$16,73.183768,100.15258,890.87236,16.291245,14513.42,Keep
+Lakeside,90% of average,$17,89.744828,96.897217,1294.7782,16.838567,21802.21,Keep
+Oakvale,67% of average,$20,67.092187,82.56071,555.44093,19.762552,10976.93,Do not add
+Hillcrest,78% of average,$21,77.997991,76.116285,667.48467,21.435758,14308.04,Do not add
+Capital City,163% of average,$25,163.20205,65.906922,3431.8199,24.756281,84959.1,Cut budget

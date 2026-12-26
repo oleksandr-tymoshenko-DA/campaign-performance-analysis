@@ -1,0 +1,9 @@
+device,step_no,step_name,people,share_of_visits,transition,share_of_previous
+Desktop,2,Product page,27711,0.49909946,Visit → Product page,0.49909946
+Desktop,3,Cart,5448,0.098123266,Product page → Cart,0.19660063
+Desktop,4,Checkout,3144,0.056626202,Cart → Checkout,0.57709251
+Desktop,5,Order,2170,0.039083606,Checkout → Order,0.69020356
+Mobile,2,Product page,145858,0.49953936,Visit → Product page,0.49953936
+Mobile,3,Cart,19272,0.066003391,Product page → Cart,0.13212851
+Mobile,4,Checkout,11147,0.038176619,Cart → Checkout,0.5784039
+Mobile,5,Order,5235,0.017929003,Checkout → Order,0.46963309

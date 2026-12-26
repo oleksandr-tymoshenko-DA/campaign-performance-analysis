@@ -1,0 +1,37 @@
+site,site_type,quality,spend,ctr,viewability,spend_text,ctr_text,viewability_text
+sport-099.example,Sport,Ads not seen,1540.96,0.0046903903,0.42798642,"$1,541",0.5%,43%
+sport-141.example,Sport,Ads not seen,714.61,0.0024550803,0.31267017,$715,0.2%,31%
+games-168.example,Games,Accidental clicks,515.44,0.030657678,0.60628168,$515,3.1%,61%
+games-079.example,Games,Accidental clicks,429.39,0.028576237,0.57654409,$429,2.9%,58%
+weather-145.example,Weather,Accidental clicks,366.02,0.028350289,0.55355022,$366,2.8%,55%
+games-116.example,Games,Accidental clicks,342.6,0.033442113,0.61831593,$343,3.3%,62%
+games-215.example,Games,Accidental clicks,300.78,0.02972429,0.59129981,$301,3.0%,59%
+news-017.example,News,Ads not seen,285.76,0.0030087904,0.28426186,$286,0.3%,28%
+games-226.example,Games,Accidental clicks,233.07,0.027390045,0.61917303,$233,2.7%,62%
+sport-100.example,Sport,Ads not seen,217.6,0.001841921,0.32376558,$218,0.2%,32%
+recipes-243.example,Recipes,Ads not seen,214.22,0.0045266364,0.30955592,$214,0.5%,31%
+games-213.example,Games,Accidental clicks,212.59,0.024070435,0.79554289,$213,2.4%,80%
+games-170.example,Games,Accidental clicks,173.25,0.031595708,0.61062063,$173,3.2%,61%
+games-074.example,Games,Accidental clicks,169.33,0.01196813,0.69424118,$169,1.2%,69%
+games-136.example,Games,Ads not seen,163.06,0.0056923386,0.36962111,$163,0.6%,37%
+forums-030.example,Forums,Ads not seen,159.04,0.001911087,0.42748712,$159,0.2%,43%
+weather-012.example,Weather,Ads not seen,146.91,0.0020738044,0.38814706,$147,0.2%,39%
+forums-146.example,Forums,Accidental clicks,133.9,0.029732216,0.74268354,$134,3.0%,74%
+games-048.example,Games,Accidental clicks,127.15,0.0081009409,0.57108606,$127,0.8%,57%
+games-239.example,Games,Accidental clicks,114.11,0.017813446,0.78399699,$114,1.8%,78%
+tv-202.example,TV,Ads not seen,92.52,0.0070022344,0.39555587,$93,0.7%,40%
+games-062.example,Games,Accidental clicks,92.29,0.016970248,0.5469973,$92,1.7%,55%
+games-080.example,Games,Accidental clicks,91.56,0.03107442,0.63905397,$92,3.1%,64%
+games-206.example,Games,Accidental clicks,83.48,0.018203854,0.48248697,$83,1.8%,48%
+games-244.example,Games,Accidental clicks,80.04,0.033613445,0.69924596,$80,3.4%,70%
+games-190.example,Games,Accidental clicks,71.37,0.035854412,0.61290592,$71,3.6%,61%
+recipes-009.example,Recipes,Accidental clicks,55.63,0.026729134,0.66459947,$56,2.7%,66%
+games-024.example,Games,Accidental clicks,41.27,0.025957058,0.51583119,$41,2.6%,52%
+fashion-242.example,Fashion,Accidental clicks,38.9,0.021190884,0.72484962,$39,2.1%,72%
+sport-013.example,Sport,Accidental clicks,32.56,0.0175013,0.68549645,$33,1.8%,69%
+games-103.example,Games,Accidental clicks,29.66,0.022254545,0.56029091,$30,2.2%,56%
+weather-241.example,Weather,Ads not seen,28.71,0.0045883587,0.27353173,$29,0.5%,27%
+news-111.example,News,Accidental clicks,21.74,0.023144453,0.50590583,$22,2.3%,51%
+games-176.example,Games,Accidental clicks,15.68,0.025968992,0.75852713,$16,2.6%,76%
+recipes-005.example,Recipes,Ads not seen,14.24,0.0015145257,0.2693102,$14,0.2%,27%
+recipes-095.example,Recipes,Ads not seen,8.19,0.010362694,0.30310881,$8,1.0%,30%

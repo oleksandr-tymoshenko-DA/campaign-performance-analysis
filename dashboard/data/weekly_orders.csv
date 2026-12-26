@@ -1,0 +1,33 @@
+week_start,series,orders
+2026-07-13,Actual,4619
+2026-07-20,Actual,4608
+2026-07-27,Actual,4609
+2026-08-03,Actual,4552
+2026-08-10,Actual,4692
+2026-08-17,Actual,4692
+2026-08-24,Actual,4574
+2026-08-31,Actual,4653
+2026-09-07,Actual,6996
+2026-09-14,Actual,7035
+2026-09-21,Actual,7084
+2026-09-28,Actual,6823
+2026-10-05,Actual,7077
+2026-10-12,Actual,7260
+2026-10-19,Actual,7179
+2026-10-26,Actual,7092
+2026-07-13,Expected without ads,4636
+2026-07-20,Expected without ads,4537
+2026-07-27,Expected without ads,4528
+2026-08-03,Expected without ads,4690
+2026-08-10,Expected without ads,4606
+2026-08-17,Expected without ads,4690
+2026-08-24,Expected without ads,4630
+2026-08-31,Expected without ads,4682
+2026-09-07,Expected without ads,5094
+2026-09-14,Expected without ads,5079
+2026-09-21,Expected without ads,5025
+2026-09-28,Expected without ads,5008
+2026-10-05,Expected without ads,4995
+2026-10-12,Expected without ads,4923
+2026-10-19,Expected without ads,5089
+2026-10-26,Expected without ads,5010
