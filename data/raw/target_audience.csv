@@ -1,0 +1,11 @@
+age,gender,in_target
+18-24,Women,Yes
+18-24,Men,Yes
+25-34,Women,Yes
+25-34,Men,Yes
+35-44,Women,Yes
+35-44,Men,Yes
+45-54,Women,No
+45-54,Men,No
+55+,Women,No
+55+,Men,No

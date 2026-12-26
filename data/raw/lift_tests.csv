@@ -1,0 +1,401 @@
+platform,test_group,contacts,users,buyers
+YouTube,ads,1,259082,715
+YouTube,ads,2,264680,945
+YouTube,ads,3,252699,957
+YouTube,ads,4,232911,995
+YouTube,ads,5,209387,955
+YouTube,ads,6,186082,911
+YouTube,ads,7,162366,880
+YouTube,ads,8,141234,745
+YouTube,ads,9,122127,673
+YouTube,ads,10,105115,630
+YouTube,ads,11,89596,561
+YouTube,ads,12,76514,488
+YouTube,ads,13,64943,424
+YouTube,ads,14,55032,433
+YouTube,ads,15,46462,325
+YouTube,ads,16,39254,295
+YouTube,ads,17,33215,226
+YouTube,ads,18,27945,199
+YouTube,ads,19,23306,175
+YouTube,ads,20,19299,133
+YouTube,ads,21,16427,109
+YouTube,ads,22,13721,118
+YouTube,ads,23,11438,86
+YouTube,ads,24,9588,71
+YouTube,ads,25,7985,66
+YouTube,ads,26,6599,55
+YouTube,ads,27,5576,34
+YouTube,ads,28,4646,37
+YouTube,ads,29,3937,20
+YouTube,ads,30,3145,15
+YouTube,ads,31,2627,28
+YouTube,ads,32,2239,11
+YouTube,ads,33,1769,9
+YouTube,ads,34,1482,15
+YouTube,ads,35,1203,2
+YouTube,ads,36,1053,10
+YouTube,ads,37,831,8
+YouTube,ads,38,668,8
+YouTube,ads,39,596,5
+YouTube,ads,40,491,2
+YouTube,control,1,45571,107
+YouTube,control,2,46928,110
+YouTube,control,3,44924,125
+YouTube,control,4,40865,127
+YouTube,control,5,36566,118
+YouTube,control,6,32700,96
+YouTube,control,7,28705,104
+YouTube,control,8,25112,74
+YouTube,control,9,21359,65
+YouTube,control,10,18450,82
+YouTube,control,11,15746,44
+YouTube,control,12,13428,38
+YouTube,control,13,11472,45
+YouTube,control,14,9860,41
+YouTube,control,15,8291,39
+YouTube,control,16,6746,32
+YouTube,control,17,5862,20
+YouTube,control,18,4866,25
+YouTube,control,19,4179,20
+YouTube,control,20,3496,20
+YouTube,control,21,2860,18
+YouTube,control,22,2406,10
+YouTube,control,23,1990,6
+YouTube,control,24,1614,5
+YouTube,control,25,1394,6
+YouTube,control,26,1143,4
+YouTube,control,27,964,5
+YouTube,control,28,838,3
+YouTube,control,29,715,3
+YouTube,control,30,585,2
+YouTube,control,31,527,3
+YouTube,control,32,407,2
+YouTube,control,33,313,3
+YouTube,control,34,268,1
+YouTube,control,35,236,2
+YouTube,control,36,173,2
+YouTube,control,37,147,0
+YouTube,control,38,115,0
+YouTube,control,39,88,2
+YouTube,control,40,83,0
+Demand Gen,ads,1,225097,621
+Demand Gen,ads,2,219541,708
+Demand Gen,ads,3,199794,771
+Demand Gen,ads,4,175288,731
+Demand Gen,ads,5,150766,681
+Demand Gen,ads,6,127792,629
+Demand Gen,ads,7,106286,565
+Demand Gen,ads,8,88172,482
+Demand Gen,ads,9,72922,356
+Demand Gen,ads,10,59718,362
+Demand Gen,ads,11,48971,263
+Demand Gen,ads,12,40061,243
+Demand Gen,ads,13,32313,178
+Demand Gen,ads,14,25785,178
+Demand Gen,ads,15,21029,143
+Demand Gen,ads,16,16786,104
+Demand Gen,ads,17,13684,108
+Demand Gen,ads,18,10721,77
+Demand Gen,ads,19,8784,73
+Demand Gen,ads,20,7002,48
+Demand Gen,ads,21,5686,41
+Demand Gen,ads,22,4515,30
+Demand Gen,ads,23,3474,24
+Demand Gen,ads,24,2781,15
+Demand Gen,ads,25,2261,14
+Demand Gen,ads,26,1705,15
+Demand Gen,ads,27,1478,9
+Demand Gen,ads,28,1188,11
+Demand Gen,ads,29,899,10
+Demand Gen,ads,30,656,7
+Demand Gen,ads,31,536,3
+Demand Gen,ads,32,430,4
+Demand Gen,ads,33,348,2
+Demand Gen,ads,34,304,3
+Demand Gen,ads,35,225,2
+Demand Gen,ads,36,174,2
+Demand Gen,ads,37,147,0
+Demand Gen,ads,38,125,0
+Demand Gen,ads,39,84,2
+Demand Gen,ads,40,68,1
+Demand Gen,control,1,39599,96
+Demand Gen,control,2,38405,103
+Demand Gen,control,3,35233,78
+Demand Gen,control,4,31078,86
+Demand Gen,control,5,26577,94
+Demand Gen,control,6,23020,76
+Demand Gen,control,7,18749,55
+Demand Gen,control,8,15449,56
+Demand Gen,control,9,12755,52
+Demand Gen,control,10,10562,37
+Demand Gen,control,11,8714,27
+Demand Gen,control,12,7072,30
+Demand Gen,control,13,5698,20
+Demand Gen,control,14,4716,24
+Demand Gen,control,15,3659,18
+Demand Gen,control,16,3043,18
+Demand Gen,control,17,2408,8
+Demand Gen,control,18,1908,6
+Demand Gen,control,19,1487,8
+Demand Gen,control,20,1249,6
+Demand Gen,control,21,951,7
+Demand Gen,control,22,791,7
+Demand Gen,control,23,602,5
+Demand Gen,control,24,479,0
+Demand Gen,control,25,385,2
+Demand Gen,control,26,337,2
+Demand Gen,control,27,245,1
+Demand Gen,control,28,206,0
+Demand Gen,control,29,145,0
+Demand Gen,control,30,112,0
+Demand Gen,control,31,98,0
+Demand Gen,control,32,76,0
+Demand Gen,control,33,59,0
+Demand Gen,control,34,52,0
+Demand Gen,control,35,45,0
+Demand Gen,control,36,29,0
+Demand Gen,control,37,34,0
+Demand Gen,control,38,18,0
+Demand Gen,control,39,12,1
+Demand Gen,control,40,9,0
+Display,ads,1,149124,403
+Display,ads,2,166239,453
+Display,ads,3,171305,531
+Display,ads,4,171272,602
+Display,ads,5,167565,605
+Display,ads,6,160330,563
+Display,ads,7,153344,566
+Display,ads,8,144627,650
+Display,ads,9,135358,571
+Display,ads,10,127003,579
+Display,ads,11,117107,499
+Display,ads,12,108382,525
+Display,ads,13,99514,488
+Display,ads,14,91815,461
+Display,ads,15,84189,456
+Display,ads,16,76160,396
+Display,ads,17,70520,368
+Display,ads,18,63526,328
+Display,ads,19,58498,319
+Display,ads,20,53178,280
+Display,ads,21,48555,271
+Display,ads,22,43938,236
+Display,ads,23,39882,187
+Display,ads,24,36077,196
+Display,ads,25,32528,174
+Display,ads,26,29589,163
+Display,ads,27,26563,148
+Display,ads,28,23917,112
+Display,ads,29,21792,116
+Display,ads,30,19465,105
+Display,ads,31,17493,84
+Display,ads,32,16050,85
+Display,ads,33,14454,72
+Display,ads,34,12961,81
+Display,ads,35,11626,51
+Display,ads,36,10506,58
+Display,ads,37,9360,49
+Display,ads,38,8396,49
+Display,ads,39,7478,39
+Display,ads,40,6944,37
+Display,control,1,26209,65
+Display,control,2,29127,55
+Display,control,3,30392,88
+Display,control,4,29999,89
+Display,control,5,29553,100
+Display,control,6,28595,110
+Display,control,7,26987,84
+Display,control,8,25118,100
+Display,control,9,23676,75
+Display,control,10,22443,81
+Display,control,11,20507,85
+Display,control,12,19079,90
+Display,control,13,17402,76
+Display,control,14,15968,71
+Display,control,15,14823,53
+Display,control,16,13657,49
+Display,control,17,12379,49
+Display,control,18,11438,41
+Display,control,19,10188,39
+Display,control,20,9503,36
+Display,control,21,8501,43
+Display,control,22,7795,32
+Display,control,23,6823,25
+Display,control,24,6398,35
+Display,control,25,5687,22
+Display,control,26,5152,28
+Display,control,27,4802,31
+Display,control,28,4310,18
+Display,control,29,3776,12
+Display,control,30,3404,14
+Display,control,31,3032,19
+Display,control,32,2834,12
+Display,control,33,2564,10
+Display,control,34,2255,10
+Display,control,35,2091,12
+Display,control,36,1812,9
+Display,control,37,1684,4
+Display,control,38,1463,5
+Display,control,39,1432,5
+Display,control,40,1226,7
+Meta,ads,1,350057,1056
+Meta,ads,2,330502,1283
+Meta,ads,3,290882,1308
+Meta,ads,4,246964,1215
+Meta,ads,5,205145,1096
+Meta,ads,6,167750,991
+Meta,ads,7,135981,790
+Meta,ads,8,109012,685
+Meta,ads,9,86537,580
+Meta,ads,10,68629,518
+Meta,ads,11,55131,404
+Meta,ads,12,42762,311
+Meta,ads,13,33216,237
+Meta,ads,14,26197,214
+Meta,ads,15,20550,155
+Meta,ads,16,15952,145
+Meta,ads,17,12152,112
+Meta,ads,18,9626,79
+Meta,ads,19,7473,53
+Meta,ads,20,5829,49
+Meta,ads,21,4398,34
+Meta,ads,22,3457,32
+Meta,ads,23,2684,18
+Meta,ads,24,1969,17
+Meta,ads,25,1585,13
+Meta,ads,26,1211,16
+Meta,ads,27,929,7
+Meta,ads,28,705,4
+Meta,ads,29,553,4
+Meta,ads,30,372,2
+Meta,ads,31,334,1
+Meta,ads,32,247,4
+Meta,ads,33,175,1
+Meta,ads,34,133,0
+Meta,ads,35,117,2
+Meta,ads,36,71,1
+Meta,ads,37,55,0
+Meta,ads,38,60,1
+Meta,ads,39,37,0
+Meta,ads,40,22,0
+Meta,control,1,61749,145
+Meta,control,2,58859,143
+Meta,control,3,51147,124
+Meta,control,4,43904,118
+Meta,control,5,35936,98
+Meta,control,6,29587,93
+Meta,control,7,23933,77
+Meta,control,8,19071,56
+Meta,control,9,15346,48
+Meta,control,10,12295,44
+Meta,control,11,9624,39
+Meta,control,12,7664,34
+Meta,control,13,5954,22
+Meta,control,14,4649,21
+Meta,control,15,3581,24
+Meta,control,16,2853,13
+Meta,control,17,2272,4
+Meta,control,18,1678,7
+Meta,control,19,1341,6
+Meta,control,20,1010,6
+Meta,control,21,762,8
+Meta,control,22,627,1
+Meta,control,23,478,3
+Meta,control,24,360,2
+Meta,control,25,304,2
+Meta,control,26,205,1
+Meta,control,27,167,1
+Meta,control,28,128,0
+Meta,control,29,84,0
+Meta,control,30,67,0
+Meta,control,31,59,0
+Meta,control,32,43,0
+Meta,control,33,49,0
+Meta,control,34,30,1
+Meta,control,35,16,0
+Meta,control,36,18,0
+Meta,control,37,11,0
+Meta,control,38,6,0
+Meta,control,39,4,0
+Meta,control,40,5,0
+TikTok,ads,1,262228,771
+TikTok,ads,2,251926,901
+TikTok,ads,3,225868,922
+TikTok,ads,4,194248,808
+TikTok,ads,5,165144,771
+TikTok,ads,6,137566,689
+TikTok,ads,7,112495,615
+TikTok,ads,8,92131,507
+TikTok,ads,9,74608,430
+TikTok,ads,10,60537,340
+TikTok,ads,11,48648,297
+TikTok,ads,12,38842,255
+TikTok,ads,13,31134,215
+TikTok,ads,14,24768,157
+TikTok,ads,15,19492,133
+TikTok,ads,16,15427,122
+TikTok,ads,17,12393,93
+TikTok,ads,18,9878,51
+TikTok,ads,19,7763,59
+TikTok,ads,20,5992,49
+TikTok,ads,21,4812,31
+TikTok,ads,22,3712,24
+TikTok,ads,23,2871,21
+TikTok,ads,24,2273,23
+TikTok,ads,25,1896,16
+TikTok,ads,26,1385,10
+TikTok,ads,27,1074,3
+TikTok,ads,28,859,5
+TikTok,ads,29,656,3
+TikTok,ads,30,533,5
+TikTok,ads,31,372,1
+TikTok,ads,32,276,1
+TikTok,ads,33,253,0
+TikTok,ads,34,201,2
+TikTok,ads,35,160,0
+TikTok,ads,36,106,0
+TikTok,ads,37,86,0
+TikTok,ads,38,70,1
+TikTok,ads,39,51,0
+TikTok,ads,40,42,0
+TikTok,control,1,46195,98
+TikTok,control,2,44165,101
+TikTok,control,3,39835,99
+TikTok,control,4,34761,98
+TikTok,control,5,29316,92
+TikTok,control,6,24199,87
+TikTok,control,7,19991,59
+TikTok,control,8,16261,64
+TikTok,control,9,13129,49
+TikTok,control,10,10692,41
+TikTok,control,11,8614,40
+TikTok,control,12,6830,27
+TikTok,control,13,5530,22
+TikTok,control,14,4389,20
+TikTok,control,15,3471,13
+TikTok,control,16,2739,11
+TikTok,control,17,2150,12
+TikTok,control,18,1757,10
+TikTok,control,19,1357,2
+TikTok,control,20,1072,5
+TikTok,control,21,816,5
+TikTok,control,22,680,1
+TikTok,control,23,516,2
+TikTok,control,24,421,1
+TikTok,control,25,351,2
+TikTok,control,26,232,1
+TikTok,control,27,201,1
+TikTok,control,28,152,1
+TikTok,control,29,108,0
+TikTok,control,30,94,0
+TikTok,control,31,75,0
+TikTok,control,32,51,1
+TikTok,control,33,56,0
+TikTok,control,34,39,0
+TikTok,control,35,24,0
+TikTok,control,36,24,0
+TikTok,control,37,14,0
+TikTok,control,38,11,0
+TikTok,control,39,9,0
+TikTok,control,40,11,1

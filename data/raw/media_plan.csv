@@ -1,0 +1,15 @@
+line_id,platform,format,audience,goal,planned_budget,planned_impressions,planned_clicks,planned_completed_views,planned_orders
+YT-1,YouTube,In-stream,Fashion shoppers,Awareness,26500.0,5242000.0,8370.0,2404300.0,
+YT-2,YouTube,In-stream,In-market clothing,Awareness,21800.0,3909000.0,8720.0,1731700.0,
+YT-3,YouTube,TV screens,Broad 18-54,Awareness,15600.0,4498000.0,2770.0,3717400.0,
+YT-4,YouTube,Shorts,Broad 18-34,Awareness,14000.0,5128000.0,12780.0,1195400.0,
+DG-1,Demand Gen,Video,Fashion shoppers,Orders,18700.0,5315000.0,43170.0,1050600.0,1420.0
+DG-2,Demand Gen,Image,Lookalike buyers,Orders,17300.0,5056000.0,54080.0,,2180.0
+DS-1,Display,Banner,Category interest,Traffic,27200.0,15894000.0,45080.0,,
+DS-2,Display,Banner,Competitor visitors,Traffic,21800.0,10777000.0,30590.0,,
+DS-3,Display,Banner,Site visitors,Orders,19000.0,8563000.0,34140.0,,3010.0
+MT-1,Meta,Video,Broad 18-54,Traffic,22300.0,5396000.0,51960.0,738700.0,
+MT-2,Meta,Carousel,Lookalike buyers,Orders,23600.0,4591000.0,64250.0,,2790.0
+MT-3,Meta,Image,Site visitors,Orders,16100.0,2425000.0,38620.0,,2730.0
+TT-1,TikTok,Video,Broad 18-34,Traffic,19800.0,6616000.0,41280.0,799200.0,
+TT-2,TikTok,Video,Fashion interest,Orders,16200.0,4466000.0,39100.0,627600.0,2200.0

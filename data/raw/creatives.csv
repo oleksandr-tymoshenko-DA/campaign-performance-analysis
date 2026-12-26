@@ -1,0 +1,29 @@
+creative_id,line_id,variant,variant_name,tested
+YT-1-A,YT-1,A,At the start,Logo
+YT-1-B,YT-1,B,At the end,Logo
+YT-2-A,YT-2,A,Product,Opening
+YT-2-B,YT-2,B,Person,Opening
+YT-3-A,YT-3,A,Price,Message
+YT-3-B,YT-3,B,Style,Message
+YT-4-A,YT-4,A,Without,Subtitles
+YT-4-B,YT-4,B,With,Subtitles
+DG-1-A,DG-1,A,Price,Message
+DG-1-B,DG-1,B,Style,Message
+DG-2-A,DG-2,A,Studio,Picture
+DG-2-B,DG-2,B,Street,Picture
+DS-1-A,DS-1,A,Shop now,Button
+DS-1-B,DS-1,B,See more,Button
+DS-2-A,DS-2,A,Price,Message
+DS-2-B,DS-2,B,Style,Message
+DS-3-A,DS-3,A,Static,Banner
+DS-3-B,DS-3,B,Animated,Banner
+MT-1-A,MT-1,A,6 s,Length
+MT-1-B,MT-1,B,15 s,Length
+MT-2-A,MT-2,A,Price,First card
+MT-2-B,MT-2,B,Style,First card
+MT-3-A,MT-3,A,Studio,Picture
+MT-3-B,MT-3,B,Street,Picture
+TT-1-A,TT-1,A,Creator,Author
+TT-1-B,TT-1,B,Brand,Author
+TT-2-A,TT-2,A,Product,Opening
+TT-2-B,TT-2,B,Person,Opening
