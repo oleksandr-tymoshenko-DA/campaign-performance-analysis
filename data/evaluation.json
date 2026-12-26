@@ -1,0 +1,34 @@
+{
+  "campaigns": 100,
+  "frequency_error_contacts": {
+    "model": 0.93,
+    "rule_of_three": 2.472,
+    "no_control_group": 25.48,
+    "average_best": 5.176
+  },
+  "budget_orders_change": {
+    "model": 0.0539,
+    "reported": 0.0041,
+    "last_click": 0.0302
+  },
+  "budget_made_worse": {
+    "model": 0.0,
+    "reported": 0.43,
+    "last_click": 0.21
+  },
+  "total_orders_error": {
+    "lift_tests": 0.0241,
+    "platform_reports": 0.7383
+  },
+  "creative_tests": {
+    "real_winners_found": 0.925,
+    "false_winners": 0.0176,
+    "textbook_false_winners": 0.3559,
+    "wrong_direction": 0.0,
+    "tests": 1400
+  },
+  "sites": {
+    "precision": 1.0,
+    "recall": 0.7545
+  }
+}
